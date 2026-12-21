@@ -4,6 +4,14 @@
 
 Mover Roster is operated by Eye To Ad Media, Denver, Colorado. Phone 1-800-481-8638.
 
+## Key facts (as of December 2026, with sources)
+
+- A company that moves household goods for pay within Colorado needs a Colorado PUC household goods permit; the number begins with HHG. Source: Colorado PUC, https://puc.colorado.gov/household-goods-movers-consumer-info
+- Colorado requires a written estimate at least 24 hours before a household move and a signed contract. Source: 4 CCR 723-6 (Colorado PUC rules).
+- Colorado released value limits a mover's liability to the lesser of 60 cents per pound per article or the depreciated value; full replacement cost is the alternative. Source: 4 CCR 723-6.
+- Moves that cross a state line fall under FMCSA; check the USDOT number at https://ai.fmcsa.dot.gov/hhg/Search.asp
+- A household goods tariff table counts a spinet piano as 60 cubic feet of truck space, an upright or baby grand as 70, a parlor grand as 80 and a pool table as 40. Source: California BHGS Maximum Rate Tariff 4, Item 410 (2023).
+
 ## Pages
 
 - [Home](https://movingcompaniesdenverco.com/): A field guide to the six kinds of Denver moving companies, how to verify any of them with the PUC or FMCSA, and free quotes from up to three independent movers.
@@ -14,6 +22,8 @@ Mover Roster is operated by Eye To Ad Media, Denver, Colorado. Phone 1-800-481-8
 - [How it works](https://movingcompaniesdenverco.com/how-it-works/): How Mover Roster passes your request to up to three independent Denver-area movers, who sees your details, what it costs (nothing), and what we do not do.
 - [For movers](https://movingcompaniesdenverco.com/list-your-company/): Colorado moving companies can ask to be considered for customer requests from Mover Roster. What we ask for, how sharing works, and what we cannot promise.
 - [Local or interstate](https://movingcompaniesdenverco.com/local-or-interstate/): Colorado PUC or FMCSA? How the state line decides your mover's regulator, your paperwork, your price protections and where you complain, with Denver edge cases.
+- [Piano moving cost](https://movingcompaniesdenverco.com/piano-moving-cost-denver/): What sets the price of a Denver piano move (piano type, steps, path, distance, extras), with a quote-sheet builder, Colorado PUC permit and valuation rules. No dollar figures.
+- [Pool tables, safes, hot tubs](https://movingcompaniesdenverco.com/pool-table-and-specialty-moves-denver/): Who moves slate pool tables, gun safes, hot tubs and other heavy items in Denver, what to measure, which permits apply, plus a quote-sheet builder.
 - [Privacy Policy](https://movingcompaniesdenverco.com/privacy/): How Mover Roster collects, uses and protects the details you send with a moving request, and how to have them deleted.
 - [Red flags](https://movingcompaniesdenverco.com/red-flags/): Moving warning signs sorted by the kind of mover: local crews, interstate carriers and brokers, labor-only help, office movers, specialists and storage firms.
 - [Terms of Use](https://movingcompaniesdenverco.com/terms/): The terms for using Mover Roster, a free mover matching service, including consent to be contacted.
@@ -25,3 +35,4 @@ Mover Roster is operated by Eye To Ad Media, Denver, Colorado. Phone 1-800-481-8
 - [Office movers](https://movingcompaniesdenverco.com/types/office-and-commercial-movers/): What office and commercial movers handle in Denver, how they quote projects, which registrations to ask about, and a planning sequence for a business move.
 - [Piano and specialty](https://movingcompaniesdenverco.com/types/piano-and-specialty-movers/): When to hire a piano or specialty mover in Denver: how they price by item and access, which permits apply, and what to measure before anyone quotes.
 - [Permit checker](https://movingcompaniesdenverco.com/verify-a-mover/): Interactive Colorado mover permit checker: walks you through the official PUC Permit Search (HHG household goods permits), flags red flags, builds a printable record; plus FMCSA steps for interstate movers.
+- [Mover type quiz](https://movingcompaniesdenverco.com/which-mover-type/): Five-question quiz that sorts a move into one of six kinds of Denver moving company and names the registration to check (PUC or FMCSA).

@@ -12,6 +12,9 @@ Mover Roster is operated by Eye To Ad Media, Denver, Colorado. Phone 1-800-481-8
 - Moves that cross a state line fall under FMCSA; check the USDOT number at https://ai.fmcsa.dot.gov/hhg/Search.asp
 - A household goods tariff table counts a spinet piano as 60 cubic feet of truck space, an upright or baby grand as 70, a parlor grand as 80 and a pool table as 40. Source: California BHGS Maximum Rate Tariff 4, Item 410 (2023).
 
+- On a Colorado in-state move, a mover without a current, valid PUC permit has no right to hold goods for payment, and no mover may refuse to release prescription medicines, medical equipment or children's goods. Source: C.R.S. 40-10.1-503 and 40-10.1-506.
+- A Colorado mover must offer binding arbitration for disputes over the amount charged or lost or damaged goods; the customer decides. Source: C.R.S. 40-10.1-507.
+
 ## Pages
 
 - [Home](https://movingcompaniesdenverco.com/): A field guide to the six kinds of Denver moving companies, how to verify any of them with the PUC or FMCSA, and free quotes from up to three independent movers.
@@ -36,3 +39,7 @@ Mover Roster is operated by Eye To Ad Media, Denver, Colorado. Phone 1-800-481-8
 - [Piano and specialty](https://movingcompaniesdenverco.com/types/piano-and-specialty-movers/): When to hire a piano or specialty mover in Denver: how they price by item and access, which permits apply, and what to measure before anyone quotes.
 - [Permit checker](https://movingcompaniesdenverco.com/verify-a-mover/): Interactive Colorado mover permit checker: walks you through the official PUC Permit Search (HHG household goods permits), flags red flags, builds a printable record; plus FMCSA steps for interstate movers.
 - [Mover type quiz](https://movingcompaniesdenverco.com/which-mover-type/): Five-question quiz that sorts a move into one of six kinds of Denver moving company and names the registration to check (PUC or FMCSA).
+- [Mover holding your belongings](https://movingcompaniesdenverco.com/mover-holding-my-belongings/): A mover is holding your belongings for more money: what to do in the first hour, day and week, with Colorado and interstate rules and who to call.
+- [Where to file a complaint](https://movingcompaniesdenverco.com/where-to-file-a-moving-complaint/): Three questions point your moving complaint to the right place: Colorado PUC, FMCSA, Attorney General, BBB, arbitration, small claims court or police.
+- [Colorado mover arbitration](https://movingcompaniesdenverco.com/colorado-mover-arbitration/): Colorado movers must offer binding arbitration over charges, loss or damage. What the law says, what it leaves out, and how it compares with small claims.
+- [Claim letter builder](https://movingcompaniesdenverco.com/damage-claim-letter-builder/): Build a moving damage claim letter in your browser: the shipment, the items and the dollar amount. Copy, download or print it. Nothing is sent or saved.

@@ -1,0 +1,29 @@
+/* Mover Roster round 3 tools: complaint router and claim letter builder. Builds on .mq and .ss in site.css. */
+.rt-multi{display:grid;gap:8px}
+.rt-offices{list-style:none;padding:0;margin:12px 0 0;counter-reset:rt}
+.rt-offices>li{counter-increment:rt;margin:0 0 12px;padding:14px 16px;background:#fff;border:1px solid var(--line);border-left:5px solid var(--p);border-radius:var(--r)}
+.rt-offices h4{margin:0 0 .4em;font-size:1.08rem}
+.rt-offices h4::before{content:counter(rt) ". "}
+.rt-offices p{margin:0 0 .5em;font-size:.95rem}
+.rt-offices a{overflow-wrap:anywhere}
+.rt-note{padding:10px 12px;background:#fff;border-radius:var(--r)}
+.rt-table td:first-child{min-width:150px}
+.rt-table table{min-width:760px}
+.ss input[type=date],.ss input[type=email],.ss input[type=tel]{width:100%;min-height:46px;padding:10px 12px;border:1.5px solid var(--line);border-radius:var(--r);background:#fff;color:var(--ink);font:inherit;font-size:16px}
+.ss input:focus,.ss select:focus,.ss textarea:focus{outline:3px solid var(--a);outline-offset:1px;border-color:var(--pd)}
+.ss [aria-invalid=true]{border-color:#b42318}
+.lb-group{min-width:0;margin:0 0 16px;padding:0;border:0}
+.lb-group>legend{font-weight:700;font-size:1.08rem;margin:0 0 8px;padding:0}
+.lb-item{min-width:0;margin:0 0 12px;padding:12px 14px;background:var(--bg);border:1px solid var(--line);border-radius:var(--r)}
+.lb-item>legend{font-weight:700;padding:0 6px}
+.lb-item .ss-grid{margin-bottom:6px}
+.lb-remove{background:none;border:0;padding:8px 0;min-height:44px;font:inherit;font-size:.92rem;font-weight:600;color:var(--pd);text-decoration:underline;cursor:pointer}
+.lb-total{font-weight:700;margin:12px 0}
+.lb-print{display:none}
+.lb-out textarea{min-height:420px}
+@media (max-width:640px){.ss .lb-stack{grid-template-columns:1fr}}
+@media print{
+  html.lb-printing body *{visibility:hidden}
+  html.lb-printing .lb-print{display:block;visibility:visible;position:absolute;left:0;top:0;width:100%;margin:0;white-space:pre-wrap;overflow-wrap:anywhere;font:12pt/1.45 Georgia,"Times New Roman",serif;color:#000}
+  html.lb-printing .bar,html.lb-printing .foot,html.lb-printing .band,html.lb-printing .body,html.lb-printing .hero-copy,html.lb-printing .quote-card{display:none}
+}
